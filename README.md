@@ -63,6 +63,8 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | SPORT-1450-3.webp | Centre Court today | [GATORFAN2525, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Wimbledon_Centre_Court_(May_15,_2019).jpg) |
 | SPORT-1480-1.webp | Jigoro Kano practising with Kyuzo Mifune | [Baseball Magazine-sha, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Jigoro_Kano_and_Kyuzo_Mifune_(restoration).jpg) |
 | SPORT-1480-2.webp | Entrance of the Kodokan, Tokyo | [Henrik Probell ( Probell ), Wikimedia Commons, CC BY-SA 2.5](https://commons.wikimedia.org/wiki/File:Kodokan_Main_Entrance.jpg) |
+| SPORT-1490-1.webp | Wilhelm Steinitz | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Steinitz,_William-4_-_DPLA_-_9eeab9ac335135c24b69ab7e36fc5354_(cropped).jpg) |
+| SPORT-1490-2.webp | Zukertort and Steinitz at the board | [A. Sternitzky, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Zukertort,_J._H._and_Steinitz,_Wilhelm_-_DPLA_-_4eefe7ed93b16225c292f96f55621477.jpg) |
 | SPORT-1510-1.webp | The first basketball court, Springfield | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Firstbasketball.jpg) |
 | SPORT-1510-2.webp | James Naismith with a ball and a basket | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Dr._James_Naismith.jpg) |
 | SPORT-1512-1.webp | Capoeira in Brazil, by Rugendas, 1800s | [Johann Moritz Rugendas, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Rugendasroda.jpg) |
@@ -86,6 +88,8 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | SPORT-1695-2.webp | Nurmi running in Antwerp, 1920 | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Paavo_Nurmi_(Antwerp_1920).jpg) |
 | SPORT-1710-1.webp | New York welcomes Gertrude Ederle home, 1926 | [New York World-Telegram, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Gertrude_Ederle_parade_NYWTS.jpg) |
 | SPORT-1710-2.webp | Gertrude Ederle swimming | [Bain News Service, publisher, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Gertrude_Ederle.jpg) |
+| SPORT-1715-1.webp | Vera Menchik in 1927 | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Vera_Menchik_1927_newspaper_photo_(cropped).png) |
+| SPORT-1715-2.webp | Vera Menchik plays several opponents at once | [Agence Rol Description French English: photo agency Français : Agence, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Miss_Menchik_jouant_aux_échecs_(cropped).jpg) |
 | SPORT-1720-1.webp | Dhyan Chand with the ball, 1936 Olympics | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Dhyan_Chand_with_the_ball_vs._France_in_the_1936_Olympic_semi-finals.jpg) |
 | SPORT-1720-2.webp | India's hockey team in Berlin, 1936 | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Indian-Hockey-Team-Berlin-1936.jpg) |
 | SPORT-1725-1.webp | Lina Radke, winner of the 800 metres, 1928 | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Lina_Radke_1928.jpg) |
@@ -168,6 +172,8 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | SPORT-2140-2.webp | Dick Pound, first head of the agency | [US Mission Canada, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Dick_Pound.jpg) |
 | SPORT-2150-1.webp | Cathy Freeman after her race, Sydney, 2000 | [Ian @ ThePaperboy.com, Wikimedia Commons, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Cathy_Freeman_2000_olympics.jpg) |
 | SPORT-2150-2.webp | Cathy Freeman in later years | [Jason Pini/AusAID, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Cathy_Freeman_(cropped).jpg) |
+| SPORT-2155-1.webp | Viswanathan Anand at the board | [Stefan64, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:VAnand07.jpg) |
+| SPORT-2155-2.webp | Anand in Manila, 1992 | [GFHund, Wikimedia Commons, CC BY 3.0](https://commons.wikimedia.org/wiki/File:Viswanathan_Anand_1992_Manila.jpg) |
 | SPORT-2170-1.webp | A league match, Chennai against Kolkata | [Chandrachoodan Gopalakrishnan, Wikimedia Commons, CC BY 3.0](https://commons.wikimedia.org/wiki/File:IPL_T20_Chennai_vs_Kolkata.JPG) |
 | SPORT-2170-2.webp | Eden Gardens, Kolkata | [Chippu Abraham, Wikimedia Commons, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Eden_Gardens.jpg) |
 | SPORT-2175-1.webp | Michael Phelps after his eighth gold, 2008 | [Bryan Allison, Wikimedia Commons, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Michael_Phelps_wins_8th_gold_medal.jpg) |
